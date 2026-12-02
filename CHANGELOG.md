@@ -1,5 +1,14 @@
 # Changelog Hiber API
 
+### 0.299 (2026-12-02)
+
+##### AssignmentService
+
+- Tag assignments to process points now transitively apply to devices assigned to the process point
+  - When you assign tag A to a process point, all devices assigned to that process point have tag A assigned automatically.
+  - Removing the device assignment from the process point automatically removes the tag from the device.
+  - Removing the tag assignment from the process point automatically removes the tag from assigned devices as well.
+
 ### 0.297 (2026-11-02)
 
 ##### AssignmentService
