@@ -1,5 +1,9 @@
 # Changelog Hiber API
 
+### 0.300 (2026-12-16)
+
+- Rearranged value types to be in alphabetical order.
+
 ### 0.299 (2026-12-02)
 
 ##### AssignmentService
